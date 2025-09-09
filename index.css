@@ -1,0 +1,73 @@
+body{
+        font-family: arrial,sanserif;
+        background:beige;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: auto;
+      }
+      #clock-Section{
+        font-size: medium;
+        font-weight: bold;
+        margin-bottom: 30px;
+        color:gray;
+        font-family: "Courier New";
+      }
+      select{
+        font-size: 1rem;
+        padding:5px 10px;
+        border-radius: 5px;
+      }
+      .clock-section h2.calculator-section h2{
+        text-align:center;
+      }
+      .calculator{
+        background-color:beige;
+        padding: 10px;
+        border-radius: 1px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0,1);
+      }
+      #display{
+        width: 300px;
+        height: 150px; 
+        font-size: medium;
+        text-align: right;
+        margin-bottom: 5px;
+        padding: 5px;
+        border: 3px solid;
+        border-radius: 5px;
+      }
+      .buttons{
+        display: grid;
+        grid-template-columns: repeat(4,60px);
+        gap: 10px;
+      }
+      button{
+        height: 50px;
+        font-size: medium;
+        border: 10px;
+        border-radius: 5px;
+        cursor: pointer;
+        background:rgb(55, 235, 64);
+        color:white;
+        transition:background0.3s;
+        padding: 5px;
+      }
+      button:hover{
+        background: darkgreen;
+      }
+      .equal{
+        grid-column: span;
+        background: darkgreen;
+      }
+      .equal:hover{
+        background: white;
+      }
+      .clear{
+        background:darkgreen(206, 206, 235);
+      }
+      .clear:hover{
+        background: darkgreen;
+      }

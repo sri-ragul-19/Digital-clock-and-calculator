@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator + DigitalClock</title>
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js"></script>
+  </head>
+  <body>
+    <div class="clock-Section">
+      <h1>Digital Clock</h1>
+      <label for="timeFormat">Choose Time Format</label>
+      <select id="timeFormat">
+        <option value="A">12-Hour</option>
+        <option value="B">24-Hour</option>
+      </select>
+      <button type="button" id="toggleBtn">Hide</button>
+      <div id="Time"></div>
+    </div>
+
+    <!--claculator-->
+    <div class="calculator">
+      <h2>Calculator</h2>
+      <input type="text" id="display" disabled />
+      <div class="buttons">
+        <button onclick="clearDisplay()" class="clear">c</button>
+        <button onclick="dataValue('/')">÷</button>
+        <button onclick="dataValue('*')">X</button>
+        <button onclick="dataValue('-')">-</button>
+
+        <button onclick="dataValue('7')">7</button>
+        <button onclick="dataValue('8')">8</button>
+        <button onclick="dataValue('9')">9</button>
+        <button onclick="dataValue('+')">+</button>
+
+        <button onclick="dataValue('4')">4</button>
+        <button onclick="dataValue('5')">5</button>
+        <button onclick="dataValue('6')">6</button>
+        <button onclick="calculateResult()">=</button>
+
+        <button onclick="dataValue('1')">1</button>
+        <button onclick="dataValue('2')">2</button>
+        <button onclick="dataValue('3')">3</button>
+
+        <button onclick="dataValue('0')">0</button>
+        <button onclick="dataValue('.')">.</button>
+      </div>
+    </div>
+  </body>
+</html>
